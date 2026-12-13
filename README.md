@@ -1,17 +1,18 @@
 # homebrew-tap
 
-Homebrew formulae for [tunnel](https://github.com/LittlePeter52012/tunnel) - Smart SSH tunnel manager.
+Homebrew formulae for [tunnel](https://github.com/LittlePeter52012/tunnel), a smart SSH port-forwarding manager.
 
 ## Install
 
 ```bash
-brew tap LittlePeter52012/tap
-brew install tunnel
+brew install LittlePeter52012/tap/tunnel
 ```
 
-## Update
+Use the full name. Homebrew's own `tunnel` formula is a different tool, and installing by full name also tells Homebrew to trust only this formula.
+
+## Upgrade
 
 ```bash
 brew update
-brew upgrade tunnel
+brew upgrade LittlePeter52012/tap/tunnel
 ```
